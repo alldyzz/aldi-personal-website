@@ -1,0 +1,9 @@
+# Dependencies & System Files
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
+*.log
